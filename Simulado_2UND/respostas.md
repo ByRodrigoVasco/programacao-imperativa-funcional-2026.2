@@ -102,3 +102,19 @@ printf("%d %s\n", strlen(s), s);
 Alternativa correta: **b**.
 
 A saída é `9 PROVA2026`. A função strcat() acrescenta "2026" no final de "PROVA", e o vetor tem espaço suficiente. A strlen() conta os caracteres antes do terminador \0, que são 5 de PROVA mais 4 de 2026. Como strlen() devolve um size_t, o especificador mais correto seria `%zu`.
+
+# Exercicio 16
+
+Código da questão:
+
+```c
+typedef struct { int x, y; } P;
+P a = {1, 2}, b;
+b = a;
+b.x = 9;
+printf("%d %d\n", a.x, b.x);
+```
+
+Alternativa correta: **c**.
+
+A saída é `1 9`. Estruturas do mesmo tipo podem ser atribuídas, e `b = a;` copia o conteúdo de todos os membros. b é uma cópia independente, então alterar b.x não muda a.x.
