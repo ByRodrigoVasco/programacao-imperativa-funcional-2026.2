@@ -34,3 +34,26 @@ printf("%d\n", t);
 Alternativa correta: **c**.
 
 O valor impresso é 5. Como op vale 2, a execução começa no case 2 e t passa a valer 2. Esse case não tem break, então a execução continua no case 3 (fall-through) e t passa a valer 5. O break do case 3 encerra o switch.
+
+# Exercicio 05
+
+Código da questão:
+
+```c
+void troca(int a, int b) {
+    int t = a;
+    a = b;
+    b = t;
+}
+
+int main() {
+    int x = 3, y = 7;
+    troca(x, y);
+    printf("%d %d\n", x, y);
+    return 0;
+}
+```
+
+Alternativa correta: **d**.
+
+A saída é `3 7`. Em C os parâmetros são passados por valor, então a função troca() recebe em a e b cópias de x e y. A troca acontece só nessas cópias, que deixam de existir quando a função termina, e x e y continuam iguais na main.
