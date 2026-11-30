@@ -88,3 +88,17 @@ printf("%d\n", m[0][2] + m[1][1] + m[2][0]);
 Alternativa correta: **c**.
 
 Os índices começam em zero e seguem a ordem [linha][coluna]. m[0][2] = 3, m[1][1] = 5 e m[2][0] = 7, que são os elementos da diagonal secundária. A soma é 3 + 5 + 7 = 15.
+
+# Exercicio 11
+
+Código da questão:
+
+```c
+char s[20] = "PROVA";
+strcat(s, "2026");
+printf("%d %s\n", strlen(s), s);
+```
+
+Alternativa correta: **b**.
+
+A saída é `9 PROVA2026`. A função strcat() acrescenta "2026" no final de "PROVA", e o vetor tem espaço suficiente. A strlen() conta os caracteres antes do terminador \0, que são 5 de PROVA mais 4 de 2026. Como strlen() devolve um size_t, o especificador mais correto seria `%zu`.
