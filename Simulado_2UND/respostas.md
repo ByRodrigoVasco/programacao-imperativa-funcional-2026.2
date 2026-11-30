@@ -118,3 +118,19 @@ printf("%d %d\n", a.x, b.x);
 Alternativa correta: **c**.
 
 A saída é `1 9`. Estruturas do mesmo tipo podem ser atribuídas, e `b = a;` copia o conteúdo de todos os membros. b é uma cópia independente, então alterar b.x não muda a.x.
+
+# Exercicio 17
+
+Código da questão:
+
+```c
+typedef union {
+    char c[8];
+    int i;
+    double d;
+} Dado;
+```
+
+Alternativa correta: **d**.
+
+sizeof(Dado) é 8. Em uma união todos os membros compartilham a mesma área de memória, então o tamanho é o do maior membro, e não a soma deles. Tanto o vetor c[8] quanto o double ocupam 8 bytes.
