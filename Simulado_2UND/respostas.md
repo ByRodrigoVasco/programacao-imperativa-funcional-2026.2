@@ -57,3 +57,18 @@ int main() {
 Alternativa correta: **d**.
 
 A saída é `3 7`. Em C os parâmetros são passados por valor, então a função troca() recebe em a e b cópias de x e y. A troca acontece só nessas cópias, que deixam de existir quando a função termina, e x e y continuam iguais na main.
+
+# Exercicio 06
+
+Código da questão:
+
+```c
+int f(int n) {
+    if (n <= 1) return 1;
+    return n + f(n - 1);
+}
+```
+
+Alternativa correta: **a**.
+
+f(4) = 4 + f(3) = 4 + 3 + f(2) = 4 + 3 + 2 + f(1). No caso base f(1) devolve 1, então o resultado é 4 + 3 + 2 + 1 = **10**.
